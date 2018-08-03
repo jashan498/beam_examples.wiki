@@ -4,7 +4,7 @@ My proposal was mainly divided into four parts:
 - [x] Solving statically indeterminate beams
 - [ ] Solving Non-Prismatic Beam
     * This includes beams having `I` as a function of `self.variable`. 
-    * Needs a workaround as `Integrate(self.load/I)` doesn't returns integrated expression.
+    * Needs a workaround as `Integrate(self.load/I)` doesn't returns integrated expression when `I` is a function of `x`.
 - [x] Point Of Contraflexure
 - [x] Maximum Deflection method
 - [x] `max_shear_force` and `max_bmoment` methods
@@ -14,7 +14,7 @@ My proposal was mainly divided into four parts:
 ### Stage 2
 - [x] Composite beams
 - [ ] Solving non-horizontal beams
-    * Needed to be discussed, if it's needed or not, as user can simply take input components perpendicular to the beam (considering there is no need to calculate the axial force in the beam).
+    * Needed to be discussed, if it's needed or not, as user can simply take input components perpendicular to the beam (considering that there is no need to calculate the axial force in the beam).
 - [x] Method to add support structures
 
 ### Stage 3
