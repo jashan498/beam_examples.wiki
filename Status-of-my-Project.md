@@ -20,7 +20,7 @@ My proposal was mainly divided into four parts:
 ### Stage 3
 - [ ] 3D beams
     * I was only able to implement things present [here](http://homes.civil.aau.dk/jc/FemteSemester/Beams3D.pdf) and I think many key things were missing from this reference.
-    * Although its PR was merged, I am not very confident about the it. Maybe someone more comfortable with 3d beam and its equations can help me in improving the class.
+    * Although its PR was merged, I am not very confident about the class. Maybe someone more comfortable with 3d beam and its equations can help me in improving the class.
 
 ### Stage 4
 - [ ] Plotting methods
