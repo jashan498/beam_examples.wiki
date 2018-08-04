@@ -2,9 +2,7 @@ My proposal was mainly divided into four parts:
 
 ### Stage 1
 - [x] Solving statically indeterminate beams
-- [ ] Solving Non-Prismatic Beam
-    * This includes beams having `I` as a function of `self.variable`. 
-    * Needs a workaround as `Integrate(self.load/I)` doesn't returns integrated expression when `I` is a function of `x`.
+- [x] Solving Non-Prismatic Beam
 - [x] Point Of Contraflexure
 - [x] Maximum Deflection method
 - [x] `max_shear_force` and `max_bmoment` methods
